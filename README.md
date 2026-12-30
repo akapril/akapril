@@ -1,7 +1,5 @@
 ![akapril](assets/akapril.svg)
 
-## I build tools for writing code and listening to music.
-
 **[TailNative](https://github.com/akapril/tailnative)** lets you build native macOS apps in Go using HTML and Tailwind, with AppKit controls instead of a WebView.
 
 **[Keelson](https://github.com/akapril/keelson)** brings Claude and Codex sessions, tasks, and notes together in a local-first desktop workspace.
